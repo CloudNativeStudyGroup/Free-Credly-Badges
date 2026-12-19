@@ -25,7 +25,7 @@ The Linux Foundation provides a neutral, trusted hub for developers to code, man
 15. [Getting Started with OpenTelemetry](https://tidd.ly/4iEVKTp). This prepares you for [OTCA](https://tidd.ly/4kRaAa8) certification. Click [here](https://medium.com/@nvsajeeva/how-to-pass-otca-opentelemetry-certified-associate-exam-e19d650cbe82) for the study guide.
 16. [Inclusive Open Source Community Orientation](https://training.linuxfoundation.org/training/inclusive-open-source-community-orientation-lfc102/)
 
-Note: If you wish to purchase advanced courses or certifications, you can find discounts in [this](https://github.com/CloudNativeStudyGroup/Linux-Foundation-Coupons) repository. 
+Note: If you wish to purchase advanced courses or certifications, you can find discounts in our [Linux Foundation coupon codes](https://github.com/CloudNativeStudyGroup/Linux-Foundation-Coupons) repository. 
 ## Cilium 
 ![Alt text](images/cilium-logo-920x460-sue-v1.png?raw=true "Cilium Logo")
 
@@ -97,7 +97,7 @@ Broadcom is a global technology leader specializing in the design, development, 
 ---
 ### Other Useful Repositories
 
-1. [Linux Foundation coupons](https://github.com/CloudNativeStudyGroup/Linux-Foundation-Coupons)
+1. [Linux Foundation coupon codes](https://github.com/CloudNativeStudyGroup/Linux-Foundation-Coupons): current discounts on the CKA, CKAD, CKS, KCNA, Kubestronaut and more
 2. Join [certdirectory.io](https://certdirectory.io) to showcase your achievements! 
 
 
